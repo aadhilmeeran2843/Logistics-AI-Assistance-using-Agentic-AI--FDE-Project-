@@ -1,4 +1,5 @@
-# Logistics-AI-Assistant-
+# Logistics-AI-Assistance-using-Agentic_AI
+
 In this project, Im building a complete enterprise-grade AI solution from raw logistics data to production deployment, I started with raw logistics data containing GPS locations, truck temperatures, routes, and telemetry and build a traditional SQL Server-based legacy system and then Im transforming this architecture into an intelligent, autonomous AI system.
 
 
